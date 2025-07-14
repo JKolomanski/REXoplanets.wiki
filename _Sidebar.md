@@ -1,3 +1,0 @@
-- [Daily](Daily)
-- [Daily 1](Daily 1)
-- [Daily 2](Daily 2)
