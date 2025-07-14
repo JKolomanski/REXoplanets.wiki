@@ -1,1 +1,1 @@
-Daily diary for keeping the notes for the internship.
+Daily diary for keeping the notes for the internship. Please copy the [template]().
