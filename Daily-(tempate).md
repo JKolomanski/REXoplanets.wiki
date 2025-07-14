@@ -45,7 +45,7 @@
 - c
 
 # Example
-## Day N (YY-MM-DD)
+## Day 42 (15-10-15)
 ### 🏁 Done
 - Implemented unit tests for `sample_function`.
 - Added new page to the application covering genome alignment visualization.
