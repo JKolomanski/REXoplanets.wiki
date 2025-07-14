@@ -1,0 +1,1 @@
+Daily diary for keeping the notes for the internship.
