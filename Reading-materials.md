@@ -1,4 +1,7 @@
-Reading materials for the internship. You can mark completed reads with ✅.
+Reading materials for the internship.
+
+- ✅ - done.
+- ⏭️ - assigned.
 
 ## Documentation
 
