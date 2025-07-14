@@ -1,1 +1,1 @@
-Daily diary for keeping the notes for the internship. Please copy the [template]().
+Daily diary for keeping the notes for the internship. Please copy the [template](https://github.com/JKolomanski/Praktyki/wiki/Daily-(tempate)).
