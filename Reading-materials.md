@@ -5,11 +5,23 @@ Reading materials for the internship.
 - 🔎 - assigned to be found. 
 
 ## Documentation
+|Resource|Status|
+|-|-|
+|[httr2](https://httr2.r-lib.org/)|-|
 
 ## Technical
 |Resource|Status|
 |-|-|
 |[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)|-|
 |[Conventional Comments](https://conventionalcomments.org/)|-|
+|[What is HTTP?](https://www.codecademy.com/article/http-requests)|-|
+|[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|-|
+|[What are HTTP status codes?](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)|-|
+|[HTTP status codes cheatsheet](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Flrreaxzfde661.jpg)|-|
 
 ## Work organization
+|Resource|Status|
+|-|-|
+|[What is SCRUM?](https://aws.amazon.com/what-is/scrum/)|-|
+|[SCRUM infographic](https://cdn.prod.website-files.com/654fd3ad88635290d9845b9e/6669a165744beda394089400_AD_4nXf25aU8dGrmOU5PZU88M4dPNnVsthvhUd3s2Kubral-wqAovkQwJIbshwN0bH7NxQAiGh1xldJWrOn9yFqAu7c3YT39rS-aP5tgQ7CH-RTIASPGWkqtIwus42kQPFNwMicHVQq6F3PfrkxEZe4mVs0MJJGS.jpeg)|-|
+|[What are Story Points?](https://teamhood.com/agile/story-point-estimation-table/)|-|
