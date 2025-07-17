@@ -83,7 +83,7 @@ The project team will collaborate using the following methods and tools:
 - Ad-hoc meetings can be scheduled as needed to resolve urgent issues or discuss specific topics.
 
 #### Communication
-- Direct, real-time communication will take place on Discord for quick questions, discussions, and informal updates.
+- Direct, real-time communication will take place on WhatsApp for quick questions, discussions, and informal updates.
 
 #### Project & Task Management
 - The GitHub board will be used for project and task management, tracking progress, and visualizing workflow.
