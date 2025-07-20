@@ -4,7 +4,7 @@
 
 ### Project Name
 
-TBA
+REXoplanets
 
 ### Project Manager
 
@@ -35,7 +35,20 @@ Jakub Kołomański, the intern, is currently studying bioinformatics and is inte
 
 ### Business Need / Problem Statement
 
-TBA
+Scientific APIs such as those provided by NASA, and other public data sources offer valuable information,
+but their complexity and lack of user-friendly interfaces makes them difficult to access and utilize.
+Especially to researchers and students with limited programming experience. 
+
+The R ecosystem offers many useful, and relatively easy to use tools for data-science, 
+but the lack of such interfaces for many public API provides a gap that could still be filled.
+
+This project addresses that gap by creating an R package that abstracts the complexity of NASA's
+Exoplanets API and provides a simple, intuitive interface for data retrieval and analysis.
+t will be accompanied by an interactive Shiny application to demonstrate its capabilities and 
+serve as a proof of concept for building practical tools on top of it.
+
+The solution will not only improve access to real-world scientific data 
+but also serve as a learning vehicle for software development, testing, documentation and data-analysis.
 
 ### Project Objectives
 
@@ -166,20 +179,20 @@ This approach ensures transparency, accountability, and efficient collaboration 
 
 ### Estimated Timeline
 
-| Date Range         | Milestone/Event                                 | Time Period         |
-|-------------------|-------------------------------------------------|---------------------|
-|                   | Project charter preparation                     |                     |
-|                   | Preparation of rules of cooperation             |                     |
-|                   | API selection and initial research              |                     |
-|                   | Requirements gathering                          |                     |
-| 2025-07-21        | Project kickoff: collaboration setup (GitHub board), define task structure, assign initial tasks | 1 day |
-| 2025-07-22–07-27  | R package initial implementation                | 6 days              |
-| 2025-07-28–07-30  | R package testing and documentation             | 3 days              |
-| 2025-07-31–08-02  | R/Shiny application development                 | 3 days              |
-| 2025-08-03–08-10  | Dashboard development and integration           | 8 days              |
-| 2025-08-11–08-12  | User and developer documentation finalization   | 2 days              |
-| 2025-08-13        | Internal testing and user acceptance testing    | 1 day               |
-| 2025-08-14–08-15  | Project review, wrap-up, and lessons learned    | 2 days              |
+| Date Range       | Milestone/Event                                                                                  | Time Period |
+|------------------|--------------------------------------------------------------------------------------------------|-------------|
+|                  | Project charter preparation                                                                      |             |
+|                  | Preparation of rules of cooperation                                                              |             |
+|                  | API selection and initial research                                                               |             |
+|                  | Requirements gathering                                                                           |             |
+| 2025-07-21       | Project kickoff: collaboration setup (GitHub board), define task structure, assign initial tasks | 1 day       |
+| 2025-07-22–07-27 | R package initial implementation                                                                 | 6 days      |
+| 2025-07-28–07-30 | R package testing and documentation                                                              | 3 days      |
+| 2025-07-31–08-02 | R/Shiny application development                                                                  | 3 days      |
+| 2025-08-03–08-10 | Dashboard development and integration                                                            | 8 days      |
+| 2025-08-11–08-12 | User and developer documentation finalization                                                    | 2 days      |
+| 2025-08-13       | Internal testing and user acceptance testing                                                     | 1 day       |
+| 2025-08-14–08-15 | Project review, wrap-up, and lessons learned                                                     | 2 days      |
 
 ## 8. Budget & Resources
 
@@ -270,5 +283,10 @@ Signature:
 
 **Jakub Kołomański (Intern / Junior Programmer)**
 
-Signature:  ________________________________
+Signature:
+
+      ／l、             
+    （ﾟ､ ｡ ７         
+      l  ~ヽ       
+      じしf_,)ノ
 
