@@ -44,7 +44,7 @@ but the lack of such interfaces for many public API provides a gap that could st
 
 This project addresses that gap by creating an R package that abstracts the complexity of NASA's
 Exoplanets API and provides a simple, intuitive interface for data retrieval and analysis.
-t will be accompanied by an interactive Shiny application to demonstrate its capabilities and 
+It will be accompanied by an interactive Shiny application to demonstrate its capabilities and 
 serve as a proof of concept for building practical tools on top of it.
 
 The solution will not only improve access to real-world scientific data 
