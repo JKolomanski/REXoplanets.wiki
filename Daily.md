@@ -17,6 +17,30 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ### ⏭️ Next
 - Start actual development
+- Read assigned learning materials
+
+## Day 2 (2025-07-22)
+### 🏁 Done
+- Read assigned materials
+- Added sample data to the package
+- Added roxygen2 to the package
+- Added a function that returns the amount of appearances of each star in a given dataset and fixed some bugs in it
+
+### 🚩 Issues
+- Not knowing how to handle version numbering when there are multiple PR's starting from the same version number
+- Not knowing the dataset and api well enough
+
+### 🎓 Learned
+- Writing functions in R:
+> - writing docstrings
+> - implementing them in a package
+- Some basic info about packages: oxygenate2, devtools, usethis
+- functions:
+> - `devtools::load_all()`
+> - `rogyxen2::roxygenise()`
+> - `dplyr::mutate(), summarise(), n()`
+
+### ⏭️ Next
 - Read about Agile and Waterfall - what are the differences?
 - Read about `roxygen2` tags.
 - Read about [tidyverse style guide](https://style.tidyverse.org/)
