@@ -7,7 +7,7 @@ Reading materials for the internship.
 ## Documentation
 |Resource|Status|
 |-|-|
-|[devtools]()|🔎|
+|[devtools](https://devtools.r-lib.org/)|✅|
 |[usethis]()|🔎|
 |[httr2](https://httr2.r-lib.org/)|-|
 
