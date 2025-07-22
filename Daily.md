@@ -1,6 +1,6 @@
 Daily diary for keeping the notes for the internship. Please copy the [template](https://github.com/JKolomanski/Praktyki/wiki/Daily-(tempate)).
 
-## Day 1 (2025-07-22)
+## Day 1 (2025-07-21)
 ### 🏁 Done
 - Set up project workflow
 - Initialized R package
