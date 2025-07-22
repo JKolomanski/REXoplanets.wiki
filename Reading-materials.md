@@ -14,7 +14,7 @@ Reading materials for the internship.
 ## Technical
 |Resource|Status|
 |-|-|
-|[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)|⏭️|
+|[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)|✅|
 |[Conventional Comments](https://conventionalcomments.org/)|⏭️|
 |[What is HTTP?](https://www.codecademy.com/article/http-requests)|-|
 |[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|-|
