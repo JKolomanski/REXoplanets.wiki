@@ -8,7 +8,7 @@ Reading materials for the internship.
 |Resource|Status|
 |-|-|
 |[devtools](https://devtools.r-lib.org/)|✅|
-|[usethis]()|🔎|
+|[usethis](https://usethis.r-lib.org/)|✅|
 |[httr2](https://httr2.r-lib.org/)|-|
 
 ## Technical
