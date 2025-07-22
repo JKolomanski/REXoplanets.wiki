@@ -30,3 +30,4 @@ Reading materials for the internship.
 |[What is MoSCoW?](https://en.wikipedia.org/wiki/MoSCoW_method)|✅|
 |[What is agile?]()|🔎|
 |[What is waterfall?]()|🔎|
+|[What is radian?](https://github.com/randy3k/radian)|⏭️|
