@@ -14,7 +14,8 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ### 🎓 Learned
 - New Github feature unlocked: Projects 
-- SCRUM, story points and MoSCoW
+- Introduced to SCRUM, story points and MoSCoW
+- Git commands: checkout and branch
 
 ### ⏭️ Next
 - Read assigned learning materials
