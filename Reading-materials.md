@@ -24,7 +24,7 @@ Reading materials for the internship.
 ## Work organization
 |Resource|Status|
 |-|-|
-|[What is SCRUM?](https://aws.amazon.com/what-is/scrum/)|⏭️|
-|[SCRUM infographic](https://cdn.prod.website-files.com/654fd3ad88635290d9845b9e/6669a165744beda394089400_AD_4nXf25aU8dGrmOU5PZU88M4dPNnVsthvhUd3s2Kubral-wqAovkQwJIbshwN0bH7NxQAiGh1xldJWrOn9yFqAu7c3YT39rS-aP5tgQ7CH-RTIASPGWkqtIwus42kQPFNwMicHVQq6F3PfrkxEZe4mVs0MJJGS.jpeg)|⏭️|
+|[What is SCRUM?](https://aws.amazon.com/what-is/scrum/)|✅|
+|[SCRUM infographic](https://cdn.prod.website-files.com/654fd3ad88635290d9845b9e/6669a165744beda394089400_AD_4nXf25aU8dGrmOU5PZU88M4dPNnVsthvhUd3s2Kubral-wqAovkQwJIbshwN0bH7NxQAiGh1xldJWrOn9yFqAu7c3YT39rS-aP5tgQ7CH-RTIASPGWkqtIwus42kQPFNwMicHVQq6F3PfrkxEZe4mVs0MJJGS.jpeg)|✅|
 |[What are Story Points?](https://teamhood.com/agile/story-point-estimation-table/)|⏭️|
 |[What is MoSCoW?](https://en.wikipedia.org/wiki/MoSCoW_method)|⏭️|
