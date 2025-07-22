@@ -10,6 +10,9 @@ Reading materials for the internship.
 |[devtools](https://devtools.r-lib.org/)|✅|
 |[usethis](https://usethis.r-lib.org/)|✅|
 |[httr2](https://httr2.r-lib.org/)|-|
+|[roxygen2]()|⏭️|
+|[lintr]()|-|
+|[testthat]()|-|
 
 ## Technical
 |Resource|Status|
@@ -30,4 +33,4 @@ Reading materials for the internship.
 |[What is MoSCoW?](https://en.wikipedia.org/wiki/MoSCoW_method)|✅|
 |[What is agile?]()|🔎|
 |[What is waterfall?]()|🔎|
-|[What is radian?](https://github.com/randy3k/radian)|⏭️|
+|[What is radian?](https://github.com/randy3k/radian)|-|
