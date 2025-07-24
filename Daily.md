@@ -50,3 +50,21 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Read `testthat` documentation.
 - Pick up tasks from the board.
 - Brainstorming regarding data transformation and interesting statistics to calculate.
+
+## Day 3 (2025-07-24)
+### 🏁 Done
+- Gathered new example data.
+- Fixed: `dplyr` missing from description file.
+- Fixed: `summarize_star_occurances` throws `dplyr` error if invalid `data_frame` is passed.
+
+### 🚩 Issues
+- lintr sometimes throws `! Malformed config file, ensure it ends in a newline
+  Malformed config setting 'linters'
+  unused argument (operator = "=")` error, seemingly randomly
+
+### 🎓 Learned
+- Agile, waterfall and differences between them
+- Basics of writing and running unit tests in R with testthat
+- rogyxen2 uses docstrings to build NAMESPACE file
+
+### ⏭️ Next
