@@ -18,6 +18,11 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### ⏭️ Next
 - Start actual development
 - Read assigned learning materials
+- Read about Agile and Waterfall - what are the differences?
+- Read about `roxygen2` tags.
+- Read about [tidyverse style guide](https://style.tidyverse.org/)
+- Thing about other types of example data, play around with sample exports.
+- Brainstorming regarding data transformation and interesting statistics to calculate.
 
 ## Day 2 (2025-07-22)
 ### 🏁 Done
@@ -32,17 +37,13 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ### 🎓 Learned
 - Writing functions in R:
-> - writing docstrings
-> - implementing them in a package
+- writing docstrings
+- implementing them in a package
 - Some basic info about packages: oxygenate2, devtools, usethis
 - functions:
-> - `devtools::load_all()`
-> - `rogyxen2::roxygenise()`
-> - `dplyr::mutate(), summarise(), n()`
+- `devtools::load_all()`
+- `rogyxen2::roxygenise()`
+- `dplyr::mutate(), summarise(), n()`
 
 ### ⏭️ Next
-- Read about Agile and Waterfall - what are the differences?
-- Read about `roxygen2` tags.
-- Read about [tidyverse style guide](https://style.tidyverse.org/)
-- Thing about other types of example data, play around with sample exports.
-- Brainstorming regarding data transformation and interesting statistics to calculate.
+- 
