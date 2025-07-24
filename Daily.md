@@ -46,4 +46,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - `dplyr::mutate(), summarise(), n()`
 
 ### ⏭️ Next
-- 
+- Find and read `lintr` documentation
+- Read `testthat` documentation.
+- Pick up tasks from the board.
+- Brainstorming regarding data transformation and interesting statistics to calculate.
