@@ -33,5 +33,5 @@ Reading materials for the internship.
 |[What are Story Points?](https://teamhood.com/agile/story-point-estimation-table/)|✅|
 |[What is MoSCoW?](https://en.wikipedia.org/wiki/MoSCoW_method)|✅|
 |[What is agile?](https://en.wikipedia.org/wiki/Agile_software_development)|✅|
-|[What is waterfall?]()|🔎|
+|[What is waterfall?](https://www.geeksforgeeks.org/software-engineering/waterfall-model/)|✅|
 |[What is radian?](https://github.com/randy3k/radian)|-|
