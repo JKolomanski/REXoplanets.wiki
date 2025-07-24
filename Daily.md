@@ -39,7 +39,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Writing functions in R:
 - writing docstrings
 - implementing them in a package
-- Some basic info about packages: oxygenate2, devtools, usethis
+- Some basic info about packages: roxygen2, devtools, usethis
 - functions:
 - `devtools::load_all()`
 - `rogyxen2::roxygenise()`
