@@ -56,6 +56,8 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Gathered new example data.
 - Fixed: `dplyr` missing from description file.
 - Fixed: `summarize_star_occurances` throws `dplyr` error if invalid `data_frame` is passed.
+- Deep research and brainstorming about package analytical capabilities:
+ - 
 
 ### 🚩 Issues
 - lintr sometimes throws `! Malformed config file, ensure it ends in a newline
@@ -68,3 +70,6 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - rogyxen2 uses docstrings to build NAMESPACE file
 
 ### ⏭️ Next
+- Add all ideas to the board
+- Finish work on ESI function
+- Pick up next tasks from the board
