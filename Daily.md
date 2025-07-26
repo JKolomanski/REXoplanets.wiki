@@ -73,3 +73,13 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Add all ideas to the board
 - Finish work on ESI function
 - Pick up next tasks from the board
+
+## Day 4 (2025-07-26)
+### 🏁 Done
+
+### 🚩 Issues
+
+### 🎓 Learned
+
+
+### ⏭️ Next
