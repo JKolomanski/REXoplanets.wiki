@@ -20,6 +20,7 @@ Reading materials for the internship.
 |[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)|✅|
 |[Conventional Comments](https://conventionalcomments.org/)|✅|
 |[Tidyverse style guide](https://style.tidyverse.org/)|✅|
+|[Separation of Concerns]()|🔎|
 |[What is HTTP?](https://www.codecademy.com/article/http-requests)|-|
 |[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|-|
 |[What are HTTP status codes?](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)|-|
