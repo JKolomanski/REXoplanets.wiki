@@ -90,3 +90,14 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### ⏭️ Next
 - Refactor ESI and Stellar Flux functions to take in singular values
 - Pick up tasks from the board
+
+## Day 4 (2025-07-27)
+### 🏁 Done
+- Finished adding constant with API link
+
+### 🚩 Issues
+
+### 🎓 Learned
+
+
+### ⏭️ Next
