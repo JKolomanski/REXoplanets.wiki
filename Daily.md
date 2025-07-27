@@ -56,8 +56,8 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Gathered new example data.
 - Fixed: `dplyr` missing from description file.
 - Fixed: `summarize_star_occurances` throws `dplyr` error if invalid `data_frame` is passed.
-- Deep research and brainstorming about package analytical capabilities:
- - 
+- Started work on ESI function.
+- Deep research and brainstorming about package analytical capabilities.
 
 ### 🚩 Issues
 - lintr sometimes throws `! Malformed config file, ensure it ends in a newline
@@ -68,6 +68,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Agile, waterfall and differences between them
 - Basics of writing and running unit tests in R with testthat
 - rogyxen2 uses docstrings to build NAMESPACE file
+- ESI and stellar flux calculations
 
 ### ⏭️ Next
 - Add all ideas to the board
@@ -76,10 +77,16 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ## Day 4 (2025-07-26)
 ### 🏁 Done
+- Worked on ESI and Stellar Flux functions
+- Started work on adding a constant with API link
+- Fixed `DESCRIPTION` file being malformed
 
 ### 🚩 Issues
+- Difficulties with data transformation in ESI and Stellar Flux functions
 
 ### 🎓 Learned
-
+- Gained more practical experience with writing R code
 
 ### ⏭️ Next
+- Refactor ESI and Stellar Flux functions to take in singular values
+- Pick up tasks from the board
