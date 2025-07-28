@@ -1,6 +1,9 @@
 Daily diary for keeping the notes for the internship. Please copy the [template](https://github.com/JKolomanski/Praktyki/wiki/Daily-(tempate)).
 suggestion(non-blocking): If we will be performing a lot of checks to validate arguments, it might be worth utilising [checkmate](https://mllg.github.io/checkmate/articles/checkmate.html) package.
 
+<details>
+<summary>Day 1</summary>
+
 ## Day 1 (2025-07-21)
 ### 🏁 Done
 - Set up project workflow
@@ -24,6 +27,10 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Read about [tidyverse style guide](https://style.tidyverse.org/)
 - Thing about other types of example data, play around with sample exports.
 - Brainstorming regarding data transformation and interesting statistics to calculate.
+
+</details>
+<details>
+<summary>Day 2</summary>
 
 ## Day 2 (2025-07-22)
 ### 🏁 Done
@@ -52,6 +59,10 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Pick up tasks from the board.
 - Brainstorming regarding data transformation and interesting statistics to calculate.
 
+</details>
+<details>
+<summary>Day 3</summary>
+
 ## Day 3 (2025-07-24)
 ### 🏁 Done
 - Gathered new example data.
@@ -76,6 +87,10 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Finish work on ESI function
 - Pick up next tasks from the board
 
+</details>
+<details>
+<summary>Day 4</summary>
+
 ## Day 4 (2025-07-26)
 ### 🏁 Done
 - Worked on ESI and Stellar Flux functions
@@ -91,6 +106,10 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 ### ⏭️ Next
 - Refactor ESI and Stellar Flux functions to take in singular values
 - Pick up tasks from the board
+
+</details>
+<details>
+<summary>Day 5</summary>
 
 ## Day 5 (2025-07-27/28)
 ### 🏁 Done
@@ -112,6 +131,8 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Read `checkmate` documentation and apply `checkmate` to assert input validity in the package.
 - Start working on API calls and functions that interface with the TAP API.
 - Read assigned reading materials.
+
+</details>
 
 ## Day 6 (2025-07-28)
 ### 🏁 Done
