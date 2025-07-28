@@ -92,7 +92,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Refactor ESI and Stellar Flux functions to take in singular values
 - Pick up tasks from the board
 
-## Day 4 (2025-07-27/28)
+## Day 5 (2025-07-27/28)
 ### 🏁 Done
 - Finished adding constant with API link
 - Research on planet classification systems
@@ -113,7 +113,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Start working on API calls and functions that interface with the TAP API.
 - Read assigned reading materials.
 
-## Day 5 (2025-07-28)
+## Day 6 (2025-07-28)
 ### 🏁 Done
 
 
