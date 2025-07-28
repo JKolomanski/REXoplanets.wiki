@@ -92,7 +92,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Refactor ESI and Stellar Flux functions to take in singular values
 - Pick up tasks from the board
 
-## Day 4 (2025-07-27)
+## Day 4 (2025-07-27/28)
 ### 🏁 Done
 - Finished adding constant with API link
 - Research on planet classification systems
@@ -105,10 +105,12 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 ### 🎓 Learned
 - Existance of `checkmate` package
 - Gained further experience with writing R functions and unit tests
+- Checkmate package
 
 ### ⏭️ Next
-- Continue doing tasks from the board
-- Read `checkmate` documentation
+- Update missing information in the `DESCRIPTION` file.
+- Read `checkmate` documentation and apply `checkmate` to assert input validity in the package.
+- Start working on API calls and functions that interface with the TAP API.
 - Read assigned reading materials.
 
 ## Day 5 (2025-07-28)
@@ -118,6 +120,5 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 ### 🚩 Issues
 
 ### 🎓 Learned
-- Checkmate package
 
 ### ⏭️ Next
