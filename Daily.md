@@ -100,7 +100,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Continued work on `calculate_esi()` and `calculate_solar_flux()`
 
 ### 🚩 Issues
-- None
+- Changed concept on `calculate_esi` input data format midway through development, adding on time.
 
 ### 🎓 Learned
 - Existance of `checkmate` package
@@ -109,6 +109,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 ### ⏭️ Next
 - Continue doing tasks from the board
 - Read `checkmate` documentation
+- Read assigned reading materials.
 
 ## Day 5 (2025-07-28)
 ### 🏁 Done
