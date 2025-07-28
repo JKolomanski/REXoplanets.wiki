@@ -103,8 +103,20 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - None
 
 ### 🎓 Learned
-- Existance of checkmate package
+- Existance of `checkmate` package
 - Gained further experience with writing R functions and unit tests
 
 ### ⏭️ Next
 - Continue doing tasks from the board
+- Read `checkmate` documentation
+
+## Day 5 (2025-07-28)
+### 🏁 Done
+
+
+### 🚩 Issues
+
+### 🎓 Learned
+- Checkmate package
+
+### ⏭️ Next
