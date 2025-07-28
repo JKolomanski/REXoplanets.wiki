@@ -95,10 +95,16 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 ## Day 4 (2025-07-27)
 ### 🏁 Done
 - Finished adding constant with API link
+- Research on planet classification systems
+- Started work on function to classify planets
+- Continued work on `calculate_esi()` and `calculate_solar_flux()`
 
 ### 🚩 Issues
+- None
 
 ### 🎓 Learned
-- checkmate package
+- Existance of checkmate package
+- Gained further experience with writing R functions and unit tests
 
 ### ⏭️ Next
+- Continue doing tasks from the board
