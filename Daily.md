@@ -1,5 +1,4 @@
 Daily diary for keeping the notes for the internship. Please copy the [template](https://github.com/JKolomanski/Praktyki/wiki/Daily-(tempate)).
-suggestion(non-blocking): If we will be performing a lot of checks to validate arguments, it might be worth utilising [checkmate](https://mllg.github.io/checkmate/articles/checkmate.html) package.
 
 <details>
 <summary>Day 1</summary>
