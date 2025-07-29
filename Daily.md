@@ -151,3 +151,8 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - `DESCRIPTION` file in R package development
 
 ### ⏭️ Next
+- Reading materials
+- (if possible) start working on function for sending API requests
+- Extend already available functionalities
+- Start brainstorming about the Shiny app
+- Add CI to the project
