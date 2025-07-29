@@ -132,9 +132,9 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Read assigned reading materials.
 
 </details>
-
 <details>
 <summary>Day 6</summary>
+
 ## Day 6 (2025-07-29)
 ### 🏁 Done
 - Added package description and authors information to the `DESCRIPTION` file.
