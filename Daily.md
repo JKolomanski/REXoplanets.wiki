@@ -133,6 +133,8 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 
 </details>
 
+<details>
+<summary>Day 6</summary>
 ## Day 6 (2025-07-29)
 ### 🏁 Done
 - Added package description and authors information to the `DESCRIPTION` file.
@@ -142,7 +144,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 
 ### 🚩 Issues
 - Exoplanets archive is experiencing a temporary interruption.
-- Error Lens VScode extension not working on another computer.
+- Lintr not working properly (can't setup on new computer).
 
 ### 🎓 Learned
 - Using `checkmate` package for easier input checking
