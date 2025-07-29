@@ -156,3 +156,20 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Extend already available functionalities
 - Start brainstorming about the Shiny app
 - Add CI to the project
+
+
+</details>
+<details>
+<summary>Day 6</summary>
+
+## Day 7 (2025-07-30)
+### 🏁 Done
+
+
+### 🚩 Issues
+- Exoplanets archive is experiencing a temporary interruption.
+
+### 🎓 Learned
+
+
+### ⏭️ Next
