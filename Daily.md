@@ -137,6 +137,7 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 
 ## Day 6 (2025-07-29)
 ### 🏁 Done
+- Finished work on ESI function
 - Added package description and authors information to the `DESCRIPTION` file.
 - Started implementing `checkmate to the package`.
 - Added missing `@examples` tags to docstrings in functions
