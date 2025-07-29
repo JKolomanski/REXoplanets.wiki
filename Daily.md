@@ -160,7 +160,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 </details>
 <details>
-<summary>Day 6</summary>
+<summary>Day 7</summary>
 
 ## Day 7 (2025-07-30)
 ### 🏁 Done
