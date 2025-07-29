@@ -122,7 +122,6 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 - Changed concept on `calculate_esi` input data format midway through development, adding on time.
 
 ### 🎓 Learned
-- Existance of `checkmate` package
 - Gained further experience with writing R functions and unit tests
 - Checkmate package
 
@@ -134,12 +133,19 @@ suggestion(non-blocking): If we will be performing a lot of checks to validate a
 
 </details>
 
-## Day 6 (2025-07-28)
+## Day 6 (2025-07-29)
 ### 🏁 Done
+- Added package description and authors information to the `DESCRIPTION` file.
+- Started implementing `checkmate to the package`.
+- Added missing `@examples` tags to docstrings in functions
 
 
 ### 🚩 Issues
+- Exoplanets archive is experiencing a temporary interruption.
+- Error Lens VScode extension not working on another computer.
 
 ### 🎓 Learned
+- Using `checkmate` package for easier input checking
+- `DESCRIPTION` file in R package development
 
 ### ⏭️ Next
