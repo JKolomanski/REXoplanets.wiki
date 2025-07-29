@@ -12,7 +12,7 @@ Reading materials for the internship.
 |[httr2](https://httr2.r-lib.org/)|🔎|
 |[roxygen2](https://roxygen2.r-lib.org/articles/rd.html)|✅|
 |[checkmate](https://mllg.github.io/checkmate/articles/checkmate.html)|✅|
-|[lintr]()|🔎|
+|[lintr](https://lintr.r-lib.org/)|✅|
 |[testthat]()|🔎|
 
 ## Technical
