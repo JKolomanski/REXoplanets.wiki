@@ -24,7 +24,7 @@ Reading materials for the internship.
 |[Separation of Concerns]()|🔎|
 |[Why you shouldn't nest your code](https://www.youtube.com/watch?v=CFRhGnuXG-4)|✅ I've already seen it 😝|
 |[What is HTTP?](https://www.codecademy.com/article/http-requests)|✅|
-|[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|⏭️|
+|[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|✅|
 |[What are HTTP status codes?](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)|⏭️|
 |[HTTP status codes cheatsheet](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Flrreaxzfde661.jpg)|⏭️|
 
