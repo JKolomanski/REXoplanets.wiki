@@ -164,7 +164,10 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ## Day 7 (2025-07-30)
 ### 🏁 Done
-- Finished work on function for classyfying planets
+- Finished work on function for classyfying planets.
+- Finished work on implementing input validation using `checkmate`.
+- Started working on data visualisation.
+- Added missing examples in documentation for most functions.
 
 ### 🚩 Issues
 - Exoplanets archive is experiencing a temporary interruption.
@@ -172,6 +175,6 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Issues with plotting resulst of `calculate_esi` with ggplot2
 
 ### 🎓 Learned
-
+- http, http methods and http status codes
 
 ### ⏭️ Next
