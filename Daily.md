@@ -164,10 +164,11 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ## Day 7 (2025-07-30)
 ### 🏁 Done
-
+- Finished work on function for classyfying planets
 
 ### 🚩 Issues
 - Exoplanets archive is experiencing a temporary interruption.
+- `testthat` `expect...()` functions take in regex string which causes the error message to be interpreted wrong
 
 ### 🎓 Learned
 
