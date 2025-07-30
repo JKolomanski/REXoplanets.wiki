@@ -22,7 +22,7 @@ Reading materials for the internship.
 |[Conventional Comments](https://conventionalcomments.org/)|✅|
 |[Tidyverse style guide](https://style.tidyverse.org/)|✅|
 |[Separation of Concerns]()|🔎|
-|[Why you shouldn't nest your code](https://www.youtube.com/watch?v=CFRhGnuXG-4)|✅|  I've already seen it 😝
+|[Why you shouldn't nest your code  I've already seen it 😝](https://www.youtube.com/watch?v=CFRhGnuXG-4)|✅|
 |[What is HTTP?](https://www.codecademy.com/article/http-requests)|⏭️|
 |[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|⏭️|
 |[What are HTTP status codes?](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)|⏭️|
