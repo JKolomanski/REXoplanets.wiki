@@ -169,6 +169,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### 🚩 Issues
 - Exoplanets archive is experiencing a temporary interruption.
 - `testthat` `expect...()` functions take in regex string which causes the error message to be interpreted wrong
+- Issues with plotting resulst of `calculate_esi` with ggplot2
 
 ### 🎓 Learned
 
