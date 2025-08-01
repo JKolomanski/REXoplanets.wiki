@@ -162,7 +162,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 7</summary>
 
-## Day 7 (2025-07-30)
+## Day 7 (2025-07-30 - 025-08-01)
 ### 🏁 Done
 - Finished work on function for classyfying planets.
 - Finished work on implementing input validation using `checkmate`.
