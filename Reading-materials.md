@@ -9,7 +9,7 @@ Reading materials for the internship.
 |-|-|
 |[devtools](https://devtools.r-lib.org/)|✅|
 |[usethis](https://usethis.r-lib.org/)|✅|
-|[httr2](https://httr2.r-lib.org/)|🔎|
+|[httr2](https://httr2.r-lib.org/)|✅|
 |[roxygen2](https://roxygen2.r-lib.org/articles/rd.html)|✅|
 |[checkmate](https://mllg.github.io/checkmate/articles/checkmate.html)|✅|
 |[lintr](https://lintr.r-lib.org/)|✅|
