@@ -183,3 +183,10 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - `tryCatch` function
 
 ### ⏭️ Next
+- More code
+- Finish table fetching function
+- Finish basic visualization function
+- Add column name label index
+- Add visualizations of star systems
+- Add unit tests for fetching function (@m-kolomanski)
+- Add boilerplate / template for Shiny application (@m-kolomanski)
