@@ -168,13 +168,18 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Finished work on implementing input validation using `checkmate`.
 - Started working on data visualisation.
 - Added missing examples in documentation for most functions.
+- Started working on function to fetch tables from API
 
 ### 🚩 Issues
 - Exoplanets archive is experiencing a temporary interruption.
 - `testthat` `expect...()` functions take in regex string which causes the error message to be interpreted wrong
 - Issues with plotting resulst of `calculate_esi` with ggplot2
+- Issues with handling caching and redirects with `httr2`
+- `read_csv` assigning wrong columns types for some fetched data from `ps` table
 
 ### 🎓 Learned
 - http, http methods and http status codes
+- basics of `httr2` package
+- `tryCatch` function
 
 ### ⏭️ Next
