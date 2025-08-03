@@ -209,4 +209,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - A lot about ggplot, scatterplots, colors in ggplot
 
 ### ⏭️ Next
-
+- Work out nice column name labels
+- Update `fetch_table` with different file formats
+- Better error messages for `fetch_table`
+- Sketch out first module with star system visualization
