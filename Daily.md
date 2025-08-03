@@ -190,3 +190,20 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Add visualizations of star systems
 - Add unit tests for fetching function (@m-kolomanski)
 - Add boilerplate / template for Shiny application (@m-kolomanski)
+
+
+## Day 7 (2025-08-02 - 025-08-03)
+### 🏁 Done
+- Finished table fetching function
+- Added function to generate scatterplot for ESI
+- Worked on function to visualize star systems
+
+### 🚩 Issues
+- R command check viewing colum names in ggplot as functions, throwing an error
+
+### 🎓 Learned
+- Git rebase
+- A lot about ggplot, scatterplots, colors in ggplot
+
+### ⏭️ Next
+
