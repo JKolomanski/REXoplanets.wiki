@@ -191,8 +191,11 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Add unit tests for fetching function (@m-kolomanski)
 - Add boilerplate / template for Shiny application (@m-kolomanski)
 
+</details>
+<details>
+<summary>Day 8</summary>
 
-## Day 7 (2025-08-02 - 025-08-03)
+## Day 8 (2025-08-02 - 025-08-03)
 ### 🏁 Done
 - Finished table fetching function
 - Added function to generate scatterplot for ESI
