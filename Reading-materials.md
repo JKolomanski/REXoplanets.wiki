@@ -14,6 +14,8 @@ Reading materials for the internship.
 |[checkmate](https://mllg.github.io/checkmate/articles/checkmate.html)|✅|
 |[lintr](https://lintr.r-lib.org/)|✅|
 |[testthat]()|🔎|
+|[bslib](https://rstudio.github.io/bslib/)|⏭️|
+|[shinytest2](https://rstudio.github.io/shinytest2/)|⏭️|
 
 ## Technical
 |Resource|Status|
@@ -27,6 +29,8 @@ Reading materials for the internship.
 |[What are HTTP methods?](https://www.codecademy.com/article/http-requests)|✅|
 |[What are HTTP status codes?](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)|✅|
 |[HTTP status codes cheatsheet](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Flrreaxzfde661.jpg)|✅|
+|[Software testing explained](https://www.youtube.com/watch?v=u6QfIXgjwGQ)|⏭️|
+|[5 types of testing software](https://www.youtube.com/watch?v=YaXJeUkBe4Y&t=9s)|⏭️|
 
 ## Work organization
 |Resource|Status|
