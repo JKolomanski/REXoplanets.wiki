@@ -207,6 +207,8 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### 🎓 Learned
 - Git rebase
 - A lot about ggplot, scatterplots, colors in ggplot
+- Modules in shiny apps exist and how they communicate with each other
+- How to test api calls
 
 ### ⏭️ Next
 - Work out nice column name labels
