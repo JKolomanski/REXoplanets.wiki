@@ -220,23 +220,19 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 9</summary>
 
-## Day 8 (2025-08-04 - 025-08-05)
+## Day 9 (2025-08-04 - 025-08-05)
 ### 🏁 Done
 - Finished function for visualizing star systems
 - Added the option to choose prettier table column names in fetch_table
-- Read assigned materials
+- Read and watched assigned materials
 
 ### 🚩 Issues
-- R command check viewing colum names in ggplot as functions, throwing an error
+- Column mapping provided by API authors had columns with duplicate labels
 
 ### 🎓 Learned
-- Git rebase
-- A lot about ggplot, scatterplots, colors in ggplot
-- Modules in shiny apps exist and how they communicate with each other
-- How to test api calls
+- Types of tests
+- `dplyr::rename()`
+- Shiny app modules
 
 ### ⏭️ Next
-- Work out nice column name labels
-- Update `fetch_table` with different file formats
-- Better error messages for `fetch_table`
-- Sketch out first module with star system visualization
+
