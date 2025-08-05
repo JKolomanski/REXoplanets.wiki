@@ -235,4 +235,12 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Shiny app modules
 
 ### ⏭️ Next
-
+- @m-kolomanski:
+  - create boilerplate module for Star systems page
+  - create search module
+- @JKolomanski
+  - refresh module on shiny
+  - work on managing multiple output formats in `fetch_table`
+  - better response handling for `fetch_table`
+  - research more calculations
+  - implement more methods for classifying planets and stars
