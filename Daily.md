@@ -244,3 +244,4 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
   - better response handling for `fetch_table`
   - research more calculations
   - implement more methods for classifying planets and stars
+  - play around with logo
