@@ -14,9 +14,9 @@ Reading materials for the internship.
 |[checkmate](https://mllg.github.io/checkmate/articles/checkmate.html)|✅|
 |[lintr](https://lintr.r-lib.org/)|✅|
 |[testthat]()|🔎|
-|[shiny modules](https://mastering-shiny.org/scaling-modules.html)|⏭️|
-|[bslib](https://rstudio.github.io/bslib/)|⏭️|
-|[shinytest2](https://rstudio.github.io/shinytest2/)|⏭️|
+|[shiny modules](https://mastering-shiny.org/scaling-modules.html)|✅|
+|[bslib](https://rstudio.github.io/bslib/)|✅|
+|[shinytest2](https://rstudio.github.io/shinytest2/)|✅|
 
 ## Technical
 |Resource|Status|
