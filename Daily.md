@@ -245,3 +245,21 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
   - research more calculations
   - implement more methods for classifying planets and stars
   - play around with logo
+
+</details>
+<details>
+<summary>Day 10</summary>
+
+## Day 10 (2025-08-07 - 2025-08-08)
+### 🏁 Done
+- Finished working on adding readable column names.
+- Added function to calculate star's habitable zone
+
+### 🚩 Issues
+- `plot_star_system` used unimported functions in examples which caused all R cmd checks to fail.
+- Issues with installing packaged via `pak` on Fedora.
+
+### 🎓 Learned
+
+
+### ⏭️ Next
