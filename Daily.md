@@ -254,6 +254,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### 🏁 Done
 - Finished working on adding readable column names.
 - Added function to calculate star's habitable zone
+- Added the ability to choose output format in `fetch_table`
 
 ### 🚩 Issues
 - `plot_star_system` used unimported functions in examples which caused all R cmd checks to fail.
