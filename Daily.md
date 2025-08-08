@@ -267,4 +267,5 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### ⏭️ Next
 - Add proper `README` to the project
 - Imrove `fetch_table` to better handle different html `responses`
-- Imrpove `calculate_esi` to allow for more specific calculations
+- Improve `calculate_esi` to allow for more specific calculations
+- Add habitable zone visualization to `plot_star_system`
