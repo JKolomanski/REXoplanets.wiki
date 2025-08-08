@@ -261,6 +261,10 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Issues with installing packaged via `pak` on Fedora.
 
 ### 🎓 Learned
-
+- Basics of structuring apps with `bslib`
+- Named lists in R
 
 ### ⏭️ Next
+- Add proper `README` to the project
+- Imrove `fetch_table` to better handle different html `responses`
+- Imrpove `calculate_esi` to allow for more specific calculations
