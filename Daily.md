@@ -250,7 +250,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 10</summary>
 
-## Day 10 (2025-08-07 - 2025-08-08)
+## Day 10 (2025-08-06 - 2025-08-07)
 ### 🏁 Done
 - Finished working on adding readable column names.
 - Added function to calculate star's habitable zone
@@ -269,3 +269,18 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Imrove `fetch_table` to better handle different html `responses`
 - Improve `calculate_esi` to allow for more specific calculations
 - Add habitable zone visualization to `plot_star_system`
+
+
+</details>
+<details>
+<summary>Day 11</summary>
+
+## Day 11 (2025-08-08)
+### 🏁 Done
+- Added proper README
+
+### 🚩 Issues
+
+### 🎓 Learned
+
+### ⏭️ Next
