@@ -278,9 +278,13 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ## Day 11 (2025-08-08)
 ### 🏁 Done
 - Added proper README
+- Extended `calculate_esi` for more flexibility
+
 
 ### 🚩 Issues
+- Having to reinstall many dependencies (possibly of system updates)
 
 ### 🎓 Learned
+- Writing README files and markdown in general
 
 ### ⏭️ Next
