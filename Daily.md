@@ -288,3 +288,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Writing README files and markdown in general
 
 ### ⏭️ Next
+- Finish README
+- Refactor new improvements to `calculate_esi`
+- Add habitable zone visualization to `plot_star_system`
+- Add better response handling for non-200 responses in `fetch_table`
