@@ -292,3 +292,19 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Refactor new improvements to `calculate_esi`
 - Add habitable zone visualization to `plot_star_system`
 - Add better response handling for non-200 responses in `fetch_table`
+
+## Day 12 (2025-08-09 - 2025-08-11)
+### 🏁 Done
+- Designed logo
+- Finished work on README
+- Experimented with refactors for `calculate_esi`
+- started work on habitable zone visualization
+
+
+### 🚩 Issues
+- R command check seing `REXoplanets.Rproj` as an improper file
+
+### 🎓 Learned
+
+
+### ⏭️ Next
