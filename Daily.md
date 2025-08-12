@@ -320,13 +320,14 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 13</summary>
 
-## Day 12 (2025-08-12)
+## Day 13 (2025-08-12)
 ### 🏁 Done
 - Finished `calculate_esi` changes
 - added habitable zone visualization
 - started work on better status code handling for `fetch_table`
 
 ### 🚩 Issues
+- API servers are experiencing issues
 
 ### 🎓 Learned
 - 
