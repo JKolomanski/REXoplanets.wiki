@@ -293,6 +293,10 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 - Add habitable zone visualization to `plot_star_system`
 - Add better response handling for non-200 responses in `fetch_table`
 
+</details>
+<details>
+<summary>Day 12</summary>
+
 ## Day 12 (2025-08-09 - 2025-08-11)
 ### 🏁 Done
 - Designed logo
@@ -306,5 +310,25 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 ### 🎓 Learned
 
+
+### ⏭️ Next
+- finish changes to `calculate_esi`
+- add habitable zone visualization
+- add better status code handling for `fetch_table`
+
+</details>
+<details>
+<summary>Day 13</summary>
+
+## Day 12 (2025-08-12)
+### 🏁 Done
+- Finished `calculate_esi` changes
+- added habitable zone visualization
+- started work on better status code handling for `fetch_table`
+
+### 🚩 Issues
+
+### 🎓 Learned
+- 
 
 ### ⏭️ Next
