@@ -320,16 +320,21 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 13</summary>
 
-## Day 13 (2025-08-12)
+## Day 13 (2025-08-12 - 2025-08-13)
 ### 🏁 Done
-- Finished `calculate_esi` changes
-- added habitable zone visualization
-- started work on better status code handling for `fetch_table`
+- Finished `calculate_esi` changes.
+- Added habitable zone visualization.
+- Started work on better status code handling for `fetch_table`.
+- Started work on module for mapping star systems.
 
 ### 🚩 Issues
-- API servers are experiencing issues
+- API servers are sometimes experiencing issues.
+- Issues with making ggplot2 fully occupy a bslib::card
 
 ### 🎓 Learned
-- 
+- writing Shiny modules in practice:
+   - writing ui functions
+   - writing server functions
+   - reactive variables
 
 ### ⏭️ Next
