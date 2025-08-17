@@ -338,3 +338,20 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
    - reactive variables
 
 ### ⏭️ Next
+- Finish better status code handling for `fetch_table`
+- Finish applications
+
+</details>
+<details>
+<summary>Day 14</summary>
+
+## Day 14 (2025-08-13 - 2025-08-17)
+### 🏁 Done
+- Finished work on better status code handling for `fetch_table`.
+- Added module for star system visualization
+### 🚩 Issues
+
+### 🎓 Learned
+
+### ⏭️ Next
+
