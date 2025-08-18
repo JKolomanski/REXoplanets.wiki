@@ -369,7 +369,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 
 </details>
 <details>
-<summary>Day 14</summary>
+<summary>Day 15</summary>
 
 ## Day 15 (2025-08-18)
 ### 🏁 Done
