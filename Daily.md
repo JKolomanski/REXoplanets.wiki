@@ -349,9 +349,39 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### 🏁 Done
 - Finished work on better status code handling for `fetch_table`.
 - Added module for star system visualization
+- Added optional legend for plotting systems
+- Added module for viewing planet information
+- Added module for viewing star information
+
 ### 🚩 Issues
+- Using `Reactable` wasn't the best choice for our data presentation needs.
 
 ### 🎓 Learned
+- Using Reactable
+- Creating responsive layouts
+- Using `bslib` for theming and layouts
+- integrating css with Shiny and `bslib`
 
 ### ⏭️ Next
+- Improve visuals for legend
+- Improve data presentation in the app
 
+
+</details>
+<details>
+<summary>Day 14</summary>
+
+## Day 15 (2025-08-18)
+### 🏁 Done
+- Finished work on all modules
+
+### 🚩 Issues
+- Struggling to achieve desired responsive grid layout 
+
+### 🎓 Learned
+- Using `bslib` value boxes
+- pkgdown
+
+### ⏭️ Next
+- Get package ready for release
+- Submit to CRAN
