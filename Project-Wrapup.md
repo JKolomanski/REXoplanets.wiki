@@ -178,13 +178,13 @@ All identified risks from the charter were successfully mitigated:
 ## Team morale
 |                        | Jakub Kołomański | Mateusz Kołomański |
 | ---------------------- | ---------------- | ------------------ |
-| Delivering Value       |                  |         ✅         |
-| Fun                    |                  |         ✅         |
-| Health of the Codebase |                  |         ⚠️         |
-| Learning               |                  |         ✅         |
-| Speed                  |                  |         ✅         |
-| Teamwork               |                  |         ✅         |
-| Stress                 |                  |         ⚠️         |
+| Delivering Value       |        ✅        |         ✅         |
+| Fun                    |        ✅        |         ✅         |
+| Health of the Codebase |        ✅        |         ⚠️         |
+| Learning               |        ✅        |         ✅         |
+| Speed                  |        ⚠️        |         ✅         |
+| Teamwork               |        ✅        |         ✅         |
+| Stress                 |        ⚠️        |         ⚠️         |
 
 Legend:
 - ✅ - Good, no issues.
