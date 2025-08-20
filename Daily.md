@@ -390,7 +390,7 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 <details>
 <summary>Day 16</summary>
 
-## Day 16 [FINAl] (2025-08-19)
+## Day 16 [FINAL] (2025-08-19)
 ### 🏁 Done
 - Merged `feature` branches with `main`
 - Got package ready for CRAN submission
