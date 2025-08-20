@@ -385,3 +385,20 @@ Daily diary for keeping the notes for the internship. Please copy the [template]
 ### ⏭️ Next
 - Get package ready for release
 - Submit to CRAN
+
+</details>
+<details>
+<summary>Day 16</summary>
+
+## Day 16 [FINAl] (2025-08-19)
+### 🏁 Done
+- Merged `feature` branches with `main`
+- Got package ready for CRAN submission
+- Submitted package to CRAN
+
+### 🚩 Issues
+- Automated checks take a long time, cashing will be required to speed up the process
+
+### 🎓 Learned
+- Resolving more complex merge conflicts in git
+- CRAN submission process
